@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MISTA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .but-one {
+            border-radius: 50px;
+            height: 25px;
+            width: 25px;
+            color: white;
+            background-color: #e90000;
+            border: none;
+        }
+
+        .body {
+            margin: 2rem;
+            padding: 2rem;
+        }
+
+        #uno {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 10px;
+            background-color: #fff;
+            padding: 1rem;
+        }
+
+        #uno img {
+            width: 8rem;
+        }
+
+        #uno-right button {
+            padding: 0.5rem;
+            border: 2px solid red;
+            background-color: white;
+            border-radius: 1.2rem;
+            color: #ff0000;
+            margin: 4px;
+        }
+
+        #uno-right button:hover {
+            background-color: #ff0000;
+            color: white;
+            transition: 0.4s;
+        }
+
+        #dos {
+            background-color: #000;
+            padding: 1rem 10rem;
+
+        }
+
+        #dos ul a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+        }
+
+        #dos ul {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #dos ul a:hover {
+            background-color: #b70101;
+        }
+
+        .postnav { 
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #000000cb;
+        }
+
+        .postnav img {
+            width: 45%;
+            border-radius: 1rem;
+        }
+
+        .postnav div {
+            width: 45%;
+        }
+
+        .postnav button {
+            padding: 0.6rem 0.8rem;
+            background-color: #ff0000;
+            color: #fff;
+            border: none;
+            margin: 1rem;
+            border-radius: 1rem;
+            opacity: 1;
+        }
+
+        .postnav button:hover {
+            opacity: 0.85;
+            transform: translateY(-2px);
+            
+        }
+
+        .postnav p, h1 {
+            color: #fff;
+        }
+
+        .ppnav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f1f1f1;
+            padding: 0 3rem 3rem 3rem;
+            gap: 0.2rem;
+        }
+
+        .steps {
+            display: block;
+            border: 0.5px solid lightgray;
+            background-color: #fff;
+            padding: 1rem;
+            border-radius: 0.25rem;
+            width: 17%;
+            line-height: 1.8rem;
+        }
+
+        #hiw {
+            background-color: #f1f1f1;
+            padding: 1.3rem 0 1.3rem 2.6rem;
+        }
+
+        .navo {
+            position: sticky;
+            top: 0;
+        }
+
+        footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            padding: 1.5rem;
+        }
+
+        footer p {
+            color: #fff;
+        }
+
+        footer a {
+            color: #cccccc;
+            text-decoration: none;
+            margin: 0.35rem;
+        }
+
+        #mista {
+            width: 8rem;
+            border-radius: 0.25rem;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px 16px;
+            padding: 26px;
+            background: #fff;
+            border: 1px solid #e3e3e7;
+            border-radius: 14px;
+        }
+
+
+        form div input {
+            width: 100%;
+            padding: 12px 13px;
+            font: inherit;
+            font-size: 14px;
+            background: #fff;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+        }
+
+        .consent {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .consent input {
+            width: 18px;
+            height: 18px;
+            margin: 0 0 0 4px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="navo">
+    <nav id="uno">
+        <img src="mista.jpeg" alt="">
+        <h3>MISTA <span style="color: #ff0000;">NAVIGATOR</span></h3>
+        <div id="uno-right">
+            <button>&nbsp;&nbsp;Find a Solution&nbsp;&nbsp;</button>
+            <button>&nbsp;&nbsp;Register&nbsp;&nbsp;</button>
+        </div>
+    </nav>
+
+    <nav id="dos">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Social Arena</a></li>
+            <li><a href="#">MISTA Dome</a></li>
+            <li><a href="#">Hot Seat</a></li>
+            <li><a href="#">Digital Market</a></li>
+            <li><a href="#">MISTA Ads</a></li>
+            <li><a href="#">MISTA Care</a></li>
+            <li><a href="#">Safety & FAQs</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+    <div class="postnav">
+        <div>
+        <p style="font-size: 18px;">PROMOTE YOUR WORK</p>
+        <h1 style="padding: 0.4rem 0;">MISTA Ads</h1>
+        <p style="font-size: 22px;">For individuals, entrepreneurs and businesses. Every advert is reviewed before it goes live.</p>
+        <button>Submit an advert</button>
+        </div>
+        <img src="hero.jpg" alt="Unavailable">
+    </div>
+
+    <h2 id="hiw">How it works</h2>
+    <div class="ppnav">
+        <div class="steps">
+            <button class="but-one">1</button>
+            <h4>Submit</h4>
+            <p>Send your advert</p>
+        </div>
+        <div class="steps">
+            <button class="but-one">2</button>
+            <h4>Review</h4>
+            <p>MISTA checks it</p>
+        </div>
+        <div class="steps">
+            <button class="but-one">3</button>
+            <h4>Approve</h4>
+            <p>You hear the result</p>
+        </div>
+        <div class="steps">
+            <button class="but-one">4</button>
+            <h4>Pay</h4>
+            <p>Where a fee applies</p>
+        </div>
+        <div class="steps">
+            <button class="but-one">5</button>
+            <h4>Publish</h4>
+            <p>Your advert goes live</p>
+        </div>
+    </div>
+    <div class="body">
+    <h2 style="color: #000;">Submit your advertisement</h2>
+        <form>
+            <div>
+            <label for="bn">Business or your name</label><br>
+            <input type="text" id="bn"><br>
+            </div>
+            <div>
+            <label for="pw">Phone or Whatsapp</label><br>
+            <input type="text" id="pw" placeholder="+234"><br>
+            </div>
+            <div>
+            <label for="email">E-mail</label><br>
+            <input type="text" id="email" placeholder="you@example.com"><br>
+            </div>
+            <div>
+            <label for="ws">Website or social link</label><br>
+            <input type="text" id="ws" placeholder="https://"><br>
+            </div>
+            <div>
+            <label for="am">Advert message</label><br>
+            <input type="text" id="am" placeholder="What are you offering?"><br>
+            </div>
+            <div>
+            <label for="ai">Advert image</label><br>
+            <input type="file" id="ai" placeholder="Choose file"><br>
+            </div>
+            <input type="checkbox" id="consent">
+            <label for="cb">My advert is honest and I have the right to use this content.</label><br>
+            <button>Send for Review</button>
+        </form>
+    </div>
+
+    <footer>
+        <img src="mista.jpeg" alt="logo" id="mista">
+        <p>Disover People . Connect Responsibly . Interact Wisely</p>
+        <span>
+            <a href="#">WhatsApp</a>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Youtube</a>
+            <a href="#">X</a>
+            <a href="#">LinkedIn</a>
+        </span>
+    </footer>
+</body>
+</html>
